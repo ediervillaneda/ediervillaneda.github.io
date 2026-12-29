@@ -10,7 +10,7 @@
     <fa-icon [icon]="menuOpen() ? 'xmark' : 'bars'" aria-hidden="true" />
   </button>
 
-  <header id="header" class="d-flex flex-column justify-content-center">
+  <header id="header">
     <nav class="nav-menu" [attr.aria-label]="ui.a11y.mainMenu">
       <ul>
         @for (item of items; track item.id) {

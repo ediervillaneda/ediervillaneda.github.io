@@ -6,7 +6,7 @@ Está publicado en https://edier.me/, en español e inglés.
 ## Stack
 
 - Angular 21: componentes standalone, signals, sin zone.js y `httpResource`.
-- Bootstrap 5.3, AOS y Font Awesome, a partir de la plantilla [MyResume](https://bootstrapmade.com/free-html-bootstrap-template-my-resume/) de BootstrapMade.
+- Bootstrap 5.3 y Font Awesome, a partir de la plantilla [MyResume](https://bootstrapmade.com/free-html-bootstrap-template-my-resume/) de BootstrapMade.
 - Vitest para pruebas, ESLint y Prettier para calidad de código.
 
 ## Desarrollo

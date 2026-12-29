@@ -31,13 +31,8 @@
                 "output": "data"
               }
             ],
-            "styles": [
-              "node_modules/bootstrap/dist/css/bootstrap.min.css",
-              "node_modules/aos/dist/aos.css",
-              "src/styles.css"
-            ],
-            "scripts": [],
-            "allowedCommonJsDependencies": ["aos"]
+            "styles": ["node_modules/bootstrap/dist/css/bootstrap.min.css", "src/styles.css"],
+            "scripts": []
           },
           "configurations": {
             "production": {
@@ -97,6 +92,7 @@
     }
   },
   "cli": {
-    "schematicCollections": ["angular-eslint"]
+    "schematicCollections": ["angular-eslint"],
+    "analytics": false
   }
 }

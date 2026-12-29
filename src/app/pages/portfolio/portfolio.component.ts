@@ -3,17 +3,6 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { PortfolioCategoryId } from '../../content/content.model';
 import { ContentService } from '../../content/content.service';
 
-interface HeaderStyle {
-  bg: string;
-  text: string;
-}
-
-const HEADER_STYLES: Record<PortfolioCategoryId, HeaderStyle> = {
-  mainframe: { bg: '#4a5568', text: '#e2e8f0' },
-  web: { bg: '#3a6186', text: '#dce8f5' },
-  financial: { bg: '#3d7a5e', text: '#d8f0e4' },
-};
-
 @Component({
   selector: 'app-portfolio',
   templateUrl: './portfolio.component.html',
@@ -42,9 +31,5 @@ export class PortfolioComponent {
 
   protected label(category: PortfolioCategoryId): string {
     return this.labels().get(category) ?? category;
-  }
-
-  protected headerStyle(category: PortfolioCategoryId): HeaderStyle {
-    return HEADER_STYLES[category];
   }
 }
