@@ -7,8 +7,8 @@ import {
 } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 
-import en from '../../firebase-data/en.json';
-import es from '../../firebase-data/es.json';
+import en from '../../content/en.json';
+import es from '../../content/es.json';
 import { SiteContent } from '../app/content/content.model';
 import { Language } from '../app/content/content.service';
 import { registerIcons } from '../app/icons';

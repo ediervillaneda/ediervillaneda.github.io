@@ -20,6 +20,7 @@
             "tsConfig": "tsconfig.app.json",
             "assets": [
               "src/favicon.ico",
+              { "glob": "_headers", "input": "public", "output": "." },
               {
                 "glob": "**/*",
                 "input": "src/assets",
@@ -27,7 +28,7 @@
               },
               {
                 "glob": "*.json",
-                "input": "firebase-data",
+                "input": "content",
                 "output": "data"
               }
             ],

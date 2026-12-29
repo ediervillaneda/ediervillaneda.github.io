@@ -1,4 +1,4 @@
-/** Shape of `firebase-data/<lang>.json`, the single source of the site content. */
+/** Shape of `content/<lang>.json`, the single source of the site content. */
 export interface SiteContent {
   meta: Meta;
   ui: UiText;
