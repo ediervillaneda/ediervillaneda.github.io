@@ -1,6 +1,5 @@
 import { DOCUMENT } from '@angular/common';
-import { Component, afterNextRender, effect, inject } from '@angular/core';
-import AOS from 'aos';
+import { Component, effect, inject } from '@angular/core';
 
 import { ContentService } from './content/content.service';
 import { AboutComponent } from './pages/about/about.component';
@@ -39,9 +38,6 @@ export class AppComponent {
 
   constructor() {
     const document = inject(DOCUMENT);
-
-    // AOS watches the DOM, so sections rendered later still animate.
-    afterNextRender(() => AOS.init({ duration: 1000, once: true }));
 
     effect(() => {
       if (this.content.loaded() || this.content.error()) {

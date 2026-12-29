@@ -55,6 +55,20 @@ describe('page sections', () => {
     expect(dates.some((h5) => h5.textContent?.includes('January 2019 - Present'))).toBe(true);
   });
 
+  it('Resume shows two jobs until "show more" is pressed', async () => {
+    const fixture = await render(ResumeComponent);
+    const element: HTMLElement = fixture.nativeElement;
+    const button = element.querySelector('button')!;
+    const shown = () => element.querySelectorAll('.col-lg-6:last-child .resume-item').length;
+
+    expect(shown()).toBe(2);
+    button.click();
+    await fixture.whenStable();
+    expect(shown()).toBe(CONTENT.es.resume.experience.length);
+    expect(button.getAttribute('aria-expanded')).toBe('true');
+    expect(button.textContent?.trim()).toBe(CONTENT.es.ui.resume.showLess);
+  });
+
   it('Skills splits the items into two balanced columns', async () => {
     const fixture = await render(SkillsComponent);
     const [left, right] = fixture.componentInstance.columns();

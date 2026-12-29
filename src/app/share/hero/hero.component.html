@@ -1,17 +1,41 @@
-<section id="hero" class="d-flex flex-column justify-content-center">
-  @if (content.content()?.hero; as hero) {
-    <div class="container" data-aos="zoom-in" data-aos-delay="100">
-      <h1>{{ hero.name }}</h1>
-      <p>
-        <span>{{ hero.role }}</span>
-      </p>
+<section id="hero">
+  @if (content.content(); as site) {
+    <div class="container">
+      <h1>{{ site.hero.name }}</h1>
+      <p class="role">{{ site.hero.role }}</p>
       <div class="social-l">
-        @for (link of hero.social; track link.url) {
+        @for (link of site.hero.social; track link.url) {
           <a [href]="link.url" target="_blank" rel="noopener" [attr.aria-label]="link.label">
             <fa-icon [icon]="['fab', link.icon]" aria-hidden="true" />
           </a>
         }
       </div>
+
+      @if (timeline(); as chart) {
+        <figure class="timeline">
+          <figcaption>{{ site.ui.hero.timeline }}</figcaption>
+          @for (lane of chart.lanes; track lane.id) {
+            <div class="lane" [class]="'lane-' + lane.id">
+              <span class="lane-name">{{ lane.label }}</span>
+              <ul class="track">
+                @for (span of lane.spans; track span.company) {
+                  <li
+                    [style.left.%]="span.left"
+                    [style.width.%]="span.width"
+                    [title]="span.company"
+                  >
+                    <span class="visually-hidden">{{ span.company }}</span>
+                  </li>
+                }
+              </ul>
+            </div>
+          }
+          <div class="axis">
+            <span>{{ chart.first }}</span>
+            <span>{{ site.ui.hero.now }}</span>
+          </div>
+        </figure>
+      }
     </div>
   }
 </section>

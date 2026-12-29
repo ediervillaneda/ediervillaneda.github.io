@@ -36,7 +36,9 @@
       "education": "Education",
       "courses": "Courses",
       "experience": "Professional Experience",
-      "present": "Present"
+      "present": "Present",
+      "showMore": "Show more",
+      "showLess": "Show less"
     },
     "portfolio": {
       "all": "All",
@@ -57,6 +59,10 @@
       "mainMenu": "Main menu",
       "backToTop": "Back to top",
       "language": "Language"
+    },
+    "hero": {
+      "timeline": "Career by platform",
+      "now": "now"
     }
   },
   "hero": {
@@ -68,22 +74,34 @@
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/ediervillaneda/"
       },
-      { "icon": "github", "label": "GitHub", "url": "https://github.com/ediervillaneda" },
-      { "icon": "facebook", "label": "Facebook", "url": "https://www.facebook.com/ediervillaneda" },
+      {
+        "icon": "github",
+        "label": "GitHub",
+        "url": "https://github.com/ediervillaneda"
+      },
+      {
+        "icon": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/ediervillaneda"
+      },
       {
         "icon": "instagram",
         "label": "Instagram",
         "url": "https://www.instagram.com/ediervillaneda/"
       },
-      { "icon": "x-twitter", "label": "X (Twitter)", "url": "https://twitter.com/EdierVillaneda" }
+      {
+        "icon": "x-twitter",
+        "label": "X (Twitter)",
+        "url": "https://twitter.com/EdierVillaneda"
+      }
     ]
   },
   "about": {
-    "description": "Systems Engineer with more than 15 years of experience in software development for the financial, healthcare and corporate sectors. Expert in IBMi (RPG ILE, COBOL/400), PHP, Node.js and Angular. Passionate about integrating legacy systems with modern technologies, process automation and software quality.",
+    "description": "Systems Engineer with more than 18 years of experience in software development for the financial, healthcare and corporate sectors. Expert in IBMi (RPG ILE, COBOL/400), PHP, Node.js and Angular. Passionate about integrating legacy systems with modern technologies, process automation and software quality.",
     "title": "Senior Software Developer | Software Analyst Developer | IT Roles",
     "summary": "Senior Software Developer with a long track record in the analysis, development and maintenance of enterprise solutions.",
     "details": "Experienced across multiple technology stacks, from IBMi mainframe to modern frontend. UiPath-certified RPA developer with knowledge of Docker, Jenkins and DevOps practices. Focused on delivering robust, scalable, high-value solutions for the business.",
-    "website": "https://ediervillaneda.github.io/",
+    "website": "https://edier.me/",
     "city": "El Cerrito",
     "country": "Colombia",
     "degree": "Systems Engineer",
@@ -94,29 +112,75 @@
   "facts": {
     "description": "More than 18 years of continuous experience in software development, systems integration and process automation.",
     "items": [
-      { "icon": "calendar-days", "value": "18+", "label": "Years of experience" },
-      { "icon": "building", "value": "6", "label": "Companies" },
-      { "icon": "diagram-project", "value": "12+", "label": "Projects delivered" },
-      { "icon": "certificate", "value": "5+", "label": "Certifications" }
+      {
+        "icon": "calendar-days",
+        "value": "18+",
+        "label": "Years of experience"
+      },
+      {
+        "icon": "building",
+        "value": "6",
+        "label": "Companies"
+      },
+      {
+        "icon": "diagram-project",
+        "value": "12+",
+        "label": "Projects delivered"
+      },
+      {
+        "icon": "certificate",
+        "value": "5+",
+        "label": "Certifications"
+      }
     ]
   },
   "skills": {
-    "description": "More than 15 years of software development experience across multiple platforms and languages.",
+    "description": "More than 18 years of software development experience across multiple platforms and languages.",
     "items": [
-      { "name": "IBM i / RPG ILE / COBOL", "level": 95 },
-      { "name": "PHP / Symfony / Laravel", "level": 90 },
-      { "name": "JavaScript / TypeScript / Angular", "level": 85 },
-      { "name": "Node.js", "level": 80 },
-      { "name": "Oracle PL/SQL", "level": 90 },
-      { "name": "Git / Azure DevOps / CI/CD", "level": 85 },
-      { "name": "Docker / Jenkins / Kubernetes", "level": 60 },
-      { "name": "Vue.js / React", "level": 50 },
-      { "name": "UiPath RPA", "level": 75 },
-      { "name": "C# / .NET", "level": 65 }
+      {
+        "name": "IBM i / RPG ILE / COBOL",
+        "level": 95
+      },
+      {
+        "name": "PHP / Symfony / Laravel",
+        "level": 90
+      },
+      {
+        "name": "JavaScript / TypeScript / Angular",
+        "level": 85
+      },
+      {
+        "name": "Node.js",
+        "level": 80
+      },
+      {
+        "name": "Oracle PL/SQL",
+        "level": 90
+      },
+      {
+        "name": "Git / Azure DevOps / CI/CD",
+        "level": 85
+      },
+      {
+        "name": "Docker / Jenkins / Kubernetes",
+        "level": 60
+      },
+      {
+        "name": "Vue.js / React",
+        "level": 50
+      },
+      {
+        "name": "UiPath RPA",
+        "level": 75
+      },
+      {
+        "name": "C# / .NET",
+        "level": 65
+      }
     ]
   },
   "resume": {
-    "description": "Systems Engineer with more than 15 years of experience in software development for the financial, healthcare and corporate sectors. Expert in IBMi, PHP, Node.js and Angular.",
+    "description": "Systems Engineer with more than 18 years of experience in software development for the financial, healthcare and corporate sectors. Expert in IBMi, PHP, Node.js and Angular.",
     "education": [
       {
         "title": "Systems Engineering degree",
@@ -164,7 +228,8 @@
           "End-to-end certification of the Pactia platform on Azure DevOps, ensuring the quality and functional compliance of the corporate portal (Aug. 2021 - Jan. 2022).",
           "Development of a pilot application and analysis of User Story documentation at Intersoftware with PHP (Jun. 2020 - Aug. 2021).",
           "Development of the Managers Portal and migration of the OP platform from 4.0 to 4.2 at Votre / Leonisa using IBMi / RPG ILE (Jun. 2019 - Apr. 2020)."
-        ]
+        ],
+        "platforms": ["ibmi", "web"]
       },
       {
         "position": "Maintenance and Support Unit Developer",
@@ -177,7 +242,8 @@
           "Integration with Visionamos through Web Services (AS/400 ↔ external server).",
           "Development with SDA, RLU and PDM, and RPG ILE support.",
           "Development and maintenance of Windows Services in C#."
-        ]
+        ],
+        "platforms": ["ibmi"]
       },
       {
         "position": "IT Analyst",
@@ -190,7 +256,8 @@
           "Optimization of high-volume queries and reports with Oracle PL/SQL.",
           "Implementation of Web Services, Symfony, AJAX and Git/SVN version control.",
           "Automation with Excel macros and data mining."
-        ]
+        ],
+        "platforms": ["web"]
       },
       {
         "position": "Outsourced Development Analyst",
@@ -201,7 +268,8 @@
         "highlights": [
           "Third-Party Payer Recovery project in PHP Symfony 2 + Oracle for the healthcare sector.",
           "Web Services development and Oracle PL/SQL optimization."
-        ]
+        ],
+        "platforms": ["web"]
       },
       {
         "position": "National Technology Analyst",
@@ -213,7 +281,8 @@
           "Development of PHP + Oracle web applications for the EPS's critical nationwide processes.",
           "Implementation of Web Services, PL/SQL and JavaScript frameworks.",
           "Process automation and query optimization."
-        ]
+        ],
+        "platforms": ["web"]
       },
       {
         "position": "Analyst Developer",
@@ -225,16 +294,26 @@
           "Web migration and development with PHP, JavaScript, jQuery, HTML and CSS.",
           "Development of the PANCE platform.",
           "Administration of MySQL and Linux servers."
-        ]
+        ],
+        "platforms": ["web"]
       }
     ]
   },
   "portfolio": {
     "description": "Projects developed for the financial, healthcare and corporate sectors, spanning multiple technologies and platforms.",
     "categories": [
-      { "id": "mainframe", "label": "Mainframe" },
-      { "id": "financial", "label": "Financial" },
-      { "id": "web", "label": "Web" }
+      {
+        "id": "mainframe",
+        "label": "Mainframe"
+      },
+      {
+        "id": "financial",
+        "label": "Financial"
+      },
+      {
+        "id": "web",
+        "label": "Web"
+      }
     ],
     "items": [
       {
@@ -243,9 +322,15 @@
         "subtype": "IBMi",
         "description": "Financial leasing management system on the IBMi platform for one of Colombia's largest banks.",
         "technologies": [
-          { "name": "IBMi", "color": "#4a5568", "textColor": "#e2e8f0" },
-          { "name": "RPG ILE", "color": "#718096", "textColor": "#e2e8f0" },
-          { "name": "COBOL", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "IBMi"
+          },
+          {
+            "name": "RPG ILE"
+          },
+          {
+            "name": "COBOL"
+          }
         ]
       },
       {
@@ -254,9 +339,15 @@
         "subtype": "Healthcare",
         "description": "Appointment and medical records management platform for a high-complexity clinic in Medellín.",
         "technologies": [
-          { "name": "PHP", "color": "#3a6186", "textColor": "#dce8f5" },
-          { "name": "Node.js", "color": "#4a7c59", "textColor": "#d8f0e0" },
-          { "name": "MySQL", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "PHP"
+          },
+          {
+            "name": "Node.js"
+          },
+          {
+            "name": "MySQL"
+          }
         ]
       },
       {
@@ -265,9 +356,15 @@
         "subtype": "DevOps",
         "description": "Corporate portal for real estate asset management integrated with CI/CD pipelines on Azure.",
         "technologies": [
-          { "name": "Azure DevOps", "color": "#4a8fa8", "textColor": "#daf0f8" },
-          { "name": "Angular", "color": "#3a6186", "textColor": "#dce8f5" },
-          { "name": ".NET", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "Azure DevOps"
+          },
+          {
+            "name": "Angular"
+          },
+          {
+            "name": ".NET"
+          }
         ]
       },
       {
@@ -276,8 +373,12 @@
         "subtype": "IBMi",
         "description": "Production, inventory and distribution modules on AS/400 for a leading Latin American fashion company.",
         "technologies": [
-          { "name": "IBMi", "color": "#4a5568", "textColor": "#e2e8f0" },
-          { "name": "RPG ILE", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "IBMi"
+          },
+          {
+            "name": "RPG ILE"
+          }
         ]
       },
       {
@@ -286,9 +387,15 @@
         "subtype": "Healthcare",
         "description": "Biosafety control and sanitary protocol tracking system for healthcare institutions.",
         "technologies": [
-          { "name": "PHP", "color": "#3a6186", "textColor": "#dce8f5" },
-          { "name": "jQuery", "color": "#9a7c2e", "textColor": "#fef3c7" },
-          { "name": "MySQL", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "PHP"
+          },
+          {
+            "name": "jQuery"
+          },
+          {
+            "name": "MySQL"
+          }
         ]
       },
       {
@@ -297,8 +404,12 @@
         "subtype": "AS/400",
         "description": "Development and maintenance of financial and accounting modules on the AS/400 platform for the banking sector.",
         "technologies": [
-          { "name": "COBOL/400", "color": "#4a5568", "textColor": "#e2e8f0" },
-          { "name": "IBMi", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "COBOL/400"
+          },
+          {
+            "name": "IBMi"
+          }
         ]
       },
       {
@@ -307,9 +418,15 @@
         "subtype": "Corporate",
         "description": "Incentive and commission management platform for sales teams with an Oracle backend and PHP Symfony.",
         "technologies": [
-          { "name": "PHP", "color": "#3a6186", "textColor": "#dce8f5" },
-          { "name": "Oracle", "color": "#8b3a3a", "textColor": "#fde8e8" },
-          { "name": "Symfony", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "PHP"
+          },
+          {
+            "name": "Oracle"
+          },
+          {
+            "name": "Symfony"
+          }
         ]
       },
       {
@@ -318,9 +435,15 @@
         "subtype": "Healthcare",
         "description": "Medical procedure authorization and member management system for a healthcare cooperative.",
         "technologies": [
-          { "name": "PHP", "color": "#3a6186", "textColor": "#dce8f5" },
-          { "name": "Oracle", "color": "#8b3a3a", "textColor": "#fde8e8" },
-          { "name": "Laravel", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "PHP"
+          },
+          {
+            "name": "Oracle"
+          },
+          {
+            "name": "Laravel"
+          }
         ]
       },
       {
@@ -329,49 +452,49 @@
         "subtype": "Education",
         "description": "Assessment and preparation platform for the PANCE exam for veterinary medicine graduates.",
         "technologies": [
-          { "name": "PHP", "color": "#3a6186", "textColor": "#dce8f5" },
-          { "name": "jQuery", "color": "#9a7c2e", "textColor": "#fef3c7" },
-          { "name": "MySQL", "color": "#718096", "textColor": "#e2e8f0" }
+          {
+            "name": "PHP"
+          },
+          {
+            "name": "jQuery"
+          },
+          {
+            "name": "MySQL"
+          }
         ]
       }
     ]
   },
   "services": {
-    "description": "More than 15 years of software development experience delivering end-to-end technology solutions for companies across many industries.",
+    "description": "More than 18 years of software development experience delivering end-to-end technology solutions for companies across many industries.",
     "items": [
       {
         "icon": "code",
-        "color": "blue",
         "title": "IBM i (AS/400) Development",
         "description": "Specialist in RPG ILE, COBOL/400, COBOL ILE, SQL/400 and enterprise solutions on IBMi systems for the financial sector."
       },
       {
         "icon": "globe",
-        "color": "orange",
         "title": "Full Stack Web Development",
         "description": "Modern web applications with PHP, Symfony, Laravel, Node.js, Angular and Vue.js. Integration of REST/SOAP services and Oracle, MySQL and PostgreSQL databases."
       },
       {
         "icon": "right-left",
-        "color": "pink",
         "title": "Systems Integration",
         "description": "Integration of legacy systems (AS/400, IBMi) with modern platforms through Web Services, middleware and REST/SOAP APIs."
       },
       {
         "icon": "robot",
-        "color": "yellow",
         "title": "RPA Automation",
         "description": "Business process automation with UiPath Studio. Streamlining repetitive workflows and reducing operating costs."
       },
       {
         "icon": "chart-line",
-        "color": "red",
         "title": "Database Optimization",
         "description": "Query optimization for Oracle PL/SQL, SQL Server, MySQL and DB2. Efficient schema design and high-volume reporting."
       },
       {
         "icon": "shield-halved",
-        "color": "teal",
         "title": "DevOps & CI/CD",
         "description": "CI/CD pipelines with Azure DevOps and Jenkins. Containerization with Docker and orchestration with Kubernetes."
       }

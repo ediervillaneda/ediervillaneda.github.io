@@ -1,17 +1,13 @@
 @if (content.content(); as site) {
-  <section id="portfolio" class="portfolio section-bg">
-    <div class="container" data-aos="fade-up">
+  <section id="portfolio" class="portfolio">
+    <div class="container">
       <div class="section-title">
         <h2>{{ site.ui.sections.portfolio }}</h2>
         <p>{{ site.portfolio.description }}</p>
       </div>
 
       <div class="row">
-        <div
-          class="col-lg-12 d-flex justify-content-center"
-          data-aos="fade-up"
-          data-aos-delay="100"
-        >
+        <div class="col-lg-12 d-flex justify-content-center">
           <div id="portfolio-flters" role="group" [attr.aria-label]="site.ui.portfolio.filters">
             <button
               type="button"
@@ -35,42 +31,20 @@
         </div>
       </div>
 
-      <div class="row portfolio-grid" data-aos="fade-up" data-aos-delay="200">
+      <div class="row gx-5 portfolio-grid">
         @for (item of filteredItems(); track item.title) {
-          @let style = headerStyle(item.category);
-          <div class="col-lg-4 col-md-6 portfolio-item mb-4">
-            <div class="card h-100 shadow-sm border-0">
-              <div
-                class="card-header d-flex justify-content-between align-items-center"
-                [style.background-color]="style.bg"
-                [style.color]="style.text"
-              >
-                <span
-                  class="badge opacity-75"
-                  [style.background-color]="style.bg"
-                  [style.color]="style.text"
-                >
-                  {{ label(item.category) }}
-                </span>
-                <small class="opacity-75" [style.color]="style.text">{{ item.subtype }}</small>
-              </div>
-              <div class="card-body">
-                <h3 class="card-title h5">{{ item.title }}</h3>
-                <p class="card-text text-muted">{{ item.description }}</p>
-                <div class="mt-2">
-                  @for (tech of item.technologies; track tech.name) {
-                    <span
-                      class="badge me-1"
-                      [style.background-color]="tech.color"
-                      [style.color]="tech.textColor"
-                    >
-                      {{ tech.name }}
-                    </span>
-                  }
-                </div>
-              </div>
+          <article class="col-lg-4 col-md-6 portfolio-item">
+            <div class="project" [class]="'project-' + item.category">
+              <h3>{{ item.title }}</h3>
+              <p class="project-kind">{{ label(item.category) }}, {{ item.subtype }}</p>
+              <p>{{ item.description }}</p>
+              <ul class="stack">
+                @for (tech of item.technologies; track tech.name) {
+                  <li>{{ tech.name }}</li>
+                }
+              </ul>
             </div>
-          </div>
+          </article>
         }
       </div>
     </div>

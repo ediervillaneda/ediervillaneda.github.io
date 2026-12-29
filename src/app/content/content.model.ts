@@ -26,6 +26,7 @@ export type NavId = 'home' | Exclude<SectionId, 'facts'>;
 export interface UiText {
   nav: Record<NavId, string>;
   sections: Record<SectionId, string>;
+  hero: { timeline: string; now: string };
   about: {
     website: string;
     city: string;
@@ -34,7 +35,14 @@ export interface UiText {
     freelance: string;
     photoAlt: string;
   };
-  resume: { education: string; courses: string; experience: string; present: string };
+  resume: {
+    education: string;
+    courses: string;
+    experience: string;
+    present: string;
+    showMore: string;
+    showLess: string;
+  };
   portfolio: { all: string; filters: string };
   contact: { location: string; email: string; social: string };
   footer: { rights: string; designedBy: string };
@@ -105,6 +113,8 @@ export interface Education {
   place: string;
 }
 
+export type Platform = 'ibmi' | 'web';
+
 export interface Experience {
   position: string;
   start: string;
@@ -113,6 +123,8 @@ export interface Experience {
   company: string;
   city: string;
   highlights: string[];
+  /** Where the work ran; drawn as lanes in the hero timeline. */
+  platforms: Platform[];
 }
 
 export interface Resume {
@@ -131,8 +143,6 @@ export interface PortfolioCategory {
 
 export interface Technology {
   name: string;
-  color: string;
-  textColor: string;
 }
 
 export interface PortfolioItem {
@@ -149,12 +159,9 @@ export interface Portfolio {
   items: PortfolioItem[];
 }
 
-export type ServiceColor = 'blue' | 'orange' | 'pink' | 'yellow' | 'red' | 'teal';
-
 export interface Service {
   /** Font Awesome solid icon name. */
   icon: string;
-  color: ServiceColor;
   title: string;
   description: string;
 }
