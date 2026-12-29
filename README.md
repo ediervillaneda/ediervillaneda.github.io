@@ -11,7 +11,7 @@ Está publicado en https://edier.me/, en español e inglés.
 
 ## Desarrollo
 
-Requiere Node.js 20.19 o superior.
+Usa Node.js 22 (ver `.nvmrc`).
 
 ```bash
 npm install
