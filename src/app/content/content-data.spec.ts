@@ -16,7 +16,7 @@ function keyPaths(value: unknown, prefix = ''): string[] {
   return [];
 }
 
-describe('firebase-data content', () => {
+describe('site content', () => {
   it('has the same structure in every language', () => {
     expect(keyPaths(CONTENT.en)).toEqual(keyPaths(CONTENT.es));
   });

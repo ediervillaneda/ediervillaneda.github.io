@@ -36,7 +36,7 @@ import {
 
 /**
  * Registers only the icons the site uses, so the bundle doesn't include the
- * whole Font Awesome packs. Icons referenced by name in `firebase-data/*.json`
+ * whole Font Awesome packs. Icons referenced by name in `content/*.json`
  * (facts, services, social links) must be added here.
  */
 export function registerIcons(): void {

@@ -16,7 +16,7 @@ function isLanguage(value: unknown): value is Language {
 
 /**
  * Loads the site content for the active language from `data/<lang>.json`
- * (built from `firebase-data/`) and keeps `<html lang>`, the title and the
+ * (built from `content/`) and keeps `<html lang>`, the title and the
  * meta description in sync with it.
  */
 @Injectable({ providedIn: 'root' })
